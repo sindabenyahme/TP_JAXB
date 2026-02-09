@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<nuages>
+    <nuage>
+        <nom>altocumulus</nom>
+        <especes>
+            <espece>lenticularis</espece>
+            <espece>stratiformis</espece>
+            <espece>castellanus</espece>
+            <espece>flocus</espece>
+        </especes>
+        <altitude max="6000" min="2000"/>
+    </nuage>
+    <nuage hydrometeore="false">
+        <nom>cirrus</nom>
+        <especes>
+            <espece>flocus</espece>
+            <espece>castellanus</espece>
+            <espece>spissatus</espece>
+            <espece>uncinus</espece>
+            <espece>fibratus</espece>
+        </especes>
+        <altitude max="12000" min="6000"/>
+    </nuage>
+    <nuage>
+        <nom>cirrocumulus</nom>
+        <especes>
+            <espece>lenticularis</espece>
+            <espece>stratiformis</espece>
+            <espece>flocus</espece>
+            <espece>castellanus</espece>
+        </especes>
+        <altitude max="7000" min="5000"/>
+    </nuage>
+    <nuage>
+        <nom>cumulus</nom>
+        <especes>
+            <espece>fractus</espece>
+            <espece>humilis</espece>
+            <espece>mediocris</espece>
+            <espece>congestus</espece>
+        </especes>
+        <altitude max="8000" min="200"/>
+    </nuage>
+    <nuage>
+        <nom>strato-cumulus</nom>
+        <especes>
+            <espece>stratiformis</espece>
+            <espece>lenticularis</espece>
+            <espece>castellanus</espece>
+        </especes>
+        <altitude max="2000" min="0"/>
+    </nuage>
+    <nuage hydrometeore="true">
+        <nom>cumulonimbus</nom>
+        <especes>
+            <espece>calvus</espece>
+            <espece>capillatus</espece>
+            <espece>mammatus</espece>
+        </especes>
+        <altitude max="18000" min="300"/>
+    </nuage>
+</nuages>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<photos>
+    <photo qualite="85">
+        <nom>examplePhoto</nom>
+        <date>2026-02-09T14:34:19.918+01:00</date>
+    </photo>
+    <photo qualite="90">
+        <nom>anotherPhoto</nom>
+        <date>2026-02-09T14:34:20.013+01:00</date>
+    </photo>
+</photos>

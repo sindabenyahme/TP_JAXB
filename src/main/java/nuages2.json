@@ -1,0 +1,95 @@
+{
+  "nuage": [
+    {
+      "nom": "altocumulus",
+      "especes": {
+        "espece": [
+          "lenticularis",
+          "stratiformis",
+          "castellanus",
+          "flocus"
+        ]
+      },
+      "altitude": {
+        "max": 6000,
+        "min": 2000
+      }
+    },
+    {
+      "nom": "cirrus",
+      "especes": {
+        "espece": [
+          "flocus",
+          "castellanus",
+          "spissatus",
+          "uncinus",
+          "fibratus"
+        ]
+      },
+      "altitude": {
+        "max": 12000,
+        "min": 6000
+      },
+      "hydrometeore": false
+    },
+    {
+      "nom": "cirrocumulus",
+      "especes": {
+        "espece": [
+          "lenticularis",
+          "stratiformis",
+          "flocus",
+          "castellanus"
+        ]
+      },
+      "altitude": {
+        "max": 7000,
+        "min": 5000
+      }
+    },
+    {
+      "nom": "cumulus",
+      "especes": {
+        "espece": [
+          "fractus",
+          "humilis",
+          "mediocris",
+          "congestus"
+        ]
+      },
+      "altitude": {
+        "max": 8000,
+        "min": 200
+      }
+    },
+    {
+      "nom": "strato-cumulus",
+      "especes": {
+        "espece": [
+          "stratiformis",
+          "lenticularis",
+          "castellanus"
+        ]
+      },
+      "altitude": {
+        "max": 2000,
+        "min": 0
+      }
+    },
+    {
+      "nom": "cumulonimbus",
+      "especes": {
+        "espece": [
+          "calvus",
+          "capillatus",
+          "mammatus"
+        ]
+      },
+      "altitude": {
+        "max": 18000,
+        "min": 300
+      },
+      "hydrometeore": true
+    }
+  ]
+}
